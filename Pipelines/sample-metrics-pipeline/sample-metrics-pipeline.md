@@ -23,6 +23,15 @@ links:
 
 </details>
 
+## Table of Contents
+
+- [Links](#links)
+- [Overview](#overview)
+- [Data Flow](#data-flow)
+- [Key Facts](#key-facts)
+
+---
+
 ## Links
 
 - [team-ownership](../../team-ownership.md) — team that owns this pipeline

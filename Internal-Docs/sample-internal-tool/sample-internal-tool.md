@@ -12,6 +12,13 @@ summary: "One sentence — what this internal tool does and when to use it."
 
 </details>
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Repo](#repo)
+- [Usage](#usage)
+- [Reference](#reference)
+
 ---
 
 ## Overview

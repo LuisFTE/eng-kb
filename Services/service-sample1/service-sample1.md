@@ -24,6 +24,16 @@ links:
 
 </details>
 
+## Table of Contents
+
+- [Links](#links)
+- [Overview](#overview)
+- [Tech Stack](#tech-stack)
+- [Repo](#repo)
+- [Development](#development)
+
+---
+
 ## Links
 
 - [sample-metrics-pipeline](../../Pipelines/sample-metrics-pipeline/sample-metrics-pipeline.md) — pipeline this service belongs to

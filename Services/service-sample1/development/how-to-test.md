@@ -6,6 +6,15 @@ tags: [development, testing]
 
 # How to Test — service-sample1
 
+## Table of Contents
+
+- [Unit Tests](#unit-tests)
+- [Integration Tests](#integration-tests)
+- [What to Test](#what-to-test)
+- [Test Data](#test-data)
+
+---
+
 ## Unit Tests
 
 ```bash

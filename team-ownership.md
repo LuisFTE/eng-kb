@@ -16,6 +16,15 @@ links:
 
 </details>
 
+## Table of Contents
+
+- [Pipelines](#pipelines)
+- [Services](#services)
+- [Tech](#tech)
+- [Internal Docs](#internal-docs)
+
+---
+
 ## Pipelines
 
 - [sample-metrics-pipeline](Pipelines/sample-metrics-pipeline/sample-metrics-pipeline.md) — metrics collection and processing pipeline

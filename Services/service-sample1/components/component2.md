@@ -20,6 +20,15 @@ links:
 
 </details>
 
+## Table of Contents
+
+- [Links](#links)
+- [Overview](#overview)
+- [Implementation](#implementation)
+- [Data Flow](#data-flow)
+
+---
+
 ## Links
 
 - [service-sample1](../service-sample1.md) — parent service

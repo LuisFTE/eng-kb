@@ -19,6 +19,14 @@ links:
 
 </details>
 
+## Table of Contents
+
+- [Links](#links)
+- [Architecture Diagram](#architecture-diagram)
+- [Notes](#notes)
+
+---
+
 ## Links
 
 - [sample-metrics-pipeline](sample-metrics-pipeline.md) — parent pipeline

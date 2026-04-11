@@ -6,6 +6,15 @@ tags: [development, runbook]
 
 # How to Run — service-sample1
 
+## Table of Contents
+
+- [Prerequisites](#prerequisites)
+- [Steps](#steps)
+- [Configuration](#configuration)
+- [Common Issues](#common-issues)
+
+---
+
 ## Prerequisites
 
 - [ ] Dependency 1

@@ -6,7 +6,23 @@ tags: [claude, instructions, guide]
 
 # Claude — Knowledge Base Guide
 
-Read this at the start of every session. It explains what this system is, how it's structured, and how to work in it.
+Read this at the start of every session.
+
+## Table of Contents
+
+- [What This System Is](#what-this-system-is)
+- [First Thing Every Session](#first-thing-every-session)
+- [File Structure](#file-structure)
+- [Folder Layout](#folder-layout)
+- [Link Topology](#link-topology)
+- [Link Type Vocabulary](#link-type-vocabulary)
+- [How to Answer Questions](#how-to-answer-questions)
+- [Accessing Source Code](#accessing-source-code)
+- [How to Build a Note from a Repo](#how-to-build-a-note-from-a-repo)
+- [How to Update a Note](#how-to-update-a-note)
+- [What NOT to Do](#what-not-to-do)
+
+--- It explains what this system is, how it's structured, and how to work in it.
 
 ---
 
