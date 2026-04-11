@@ -132,6 +132,7 @@ service ↔ components (all bidirectional)
 | `depicted-in` | `depicts` |
 | `flows-to` | `flows-from` |
 | `part-of` | `includes` |
+| `used-by` | — (unidirectional — Tech → Service only) |
 
 Always add the reverse link on the target note. Links are always bidirectional.
 
