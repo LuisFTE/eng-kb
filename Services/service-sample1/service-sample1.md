@@ -48,9 +48,14 @@ What this service does, why it exists, and what problem it solves.
 
 ## Repo
 
-`https://github.com/<org>/service-sample1`
+[https://github.com/<org>/service-sample1](https://github.com/<org>/service-sample1)
 
-Clone locally and symlink: `ln -s /path/to/clone repo/service-sample1`
+To get source code access, clone the repo and symlink it into this folder:
+
+```bash
+git clone https://github.com/<org>/service-sample1 /path/to/clone/service-sample1
+ln -s /path/to/clone/service-sample1 Services/service-sample1/repo/service-sample1
+```
 
 ---
 
