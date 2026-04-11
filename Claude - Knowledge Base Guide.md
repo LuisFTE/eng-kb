@@ -133,6 +133,29 @@ Always add the reverse link on the target note. Links are always bidirectional.
 
 ---
 
+## Accessing Source Code
+
+The knowledge base notes are always the first source of truth. Only go to the actual source code when:
+
+- Asked to show a specific implementation in code
+- A note is missing detail that can only be answered by reading the source
+
+**How to access source code:**
+
+Check if the repo is symlinked locally under the service folder:
+
+```
+Services/<service>/repo/<service>
+```
+
+- **Symlink exists** → read the source directly from that path
+- **Symlink does not exist** → do not guess or fetch remotely. Tell the user:
+  > "I need to look at the source code for `<service>` to answer this. Clone the repo and symlink it:
+  > `ln -s /path/to/cloned/<service> Services/<service>/repo/<service>`
+  > Then ask again."
+
+---
+
 ## How to Build a Note from a Repo
 
 When Luis shares a repo:
