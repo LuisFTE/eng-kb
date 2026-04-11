@@ -1,0 +1,13 @@
+# Local repo symlinks
+Services/*/repo/*
+Pipelines/*/repo/*
+Tech/*/*/repo/*
+Internal-Docs/*/repo/*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

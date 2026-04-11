@@ -1,0 +1,165 @@
+---
+title: Claude - Knowledge Base Guide
+type: reference
+tags: [claude, instructions, guide]
+---
+
+# Claude — Knowledge Base Guide
+
+Read this at the start of every session. It explains what this system is, how it's structured, and how to work in it.
+
+---
+
+## What This System Is
+
+This is a team engineering knowledge base — a graph of interlinked markdown files mapping every system, service, pipeline, and technology the team owns. It serves two purposes:
+
+- **Claude's context:** navigate it to answer development questions, trace system behaviour, and assist with implementation
+- **Team documentation:** engineers read it directly as a reference
+
+You are both navigator and maintainer. If you find a gap while answering a question, fill it in.
+
+---
+
+## First Thing Every Session
+
+Read `team-ownership.md` before doing anything else. It lists every pipeline and service the team owns and is your entry point into the graph.
+
+---
+
+## File Structure
+
+Every note follows this structure:
+
+```markdown
+---
+yaml frontmatter
+---
+
+<details>
+<summary>Claude Metadata</summary>
+
+summary: "One sentence — what this is and its current state."
+
+links:
+  - target: "[[...]]"
+    type: link-type
+    reason: "Why this link exists."
+
+</details>
+
+## Links
+- [human readable](../path) — one line description
+
+---
+
+## Overview
+...content, diagrams, etc.
+```
+
+**Read the `<details>` block first.** The summary and links are enough to understand the node and decide whether to go deeper. Only read the full file when the question requires it.
+
+---
+
+## Folder Layout
+
+```
+team-ownership.md          ← read first every session
+Services/                  ← one folder per service
+  <service>/
+    <service>.md           ← service overview + repo link
+    components/
+      <component>.md       ← class/publisher/subscriber detail
+    development/
+      how-to-run.md
+      how-to-test.md
+    repo/
+      <service> → symlink  ← local only, gitignored
+Pipelines/                 ← one folder per pipeline
+  <pipeline>/
+    <pipeline>.md
+    overall-structure-diagram.md   ← Mermaid + links to top-level nodes
+Tech/                      ← structure emerges as team adds things
+Internal-Docs/             ← reference library, consulted on demand
+  <tool>/
+    <tool>.md
+    repo/
+      <tool> → symlink
+```
+
+---
+
+## Link Topology
+
+```
+team-ownership ↔ all pipelines
+Pipeline ↔ overall-structure-diagram
+overall-structure-diagram ↔ top-level nodes only (services, DBs, Kafka clusters — not tables or components)
+Pipeline ↔ service ↔ kafka-topic ↔ service ↔ DB
+DB ↔ tables
+service ↔ components (all bidirectional)
+```
+
+**Internal-Docs:** not part of the graph. Consult on demand when a question or implementation requires specific details.
+
+---
+
+## Link Type Vocabulary
+
+| Type | Reverse |
+|---|---|
+| `publishes-to` | `published-by` |
+| `consumes-from` | `consumed-by` |
+| `reads` | `read-by` |
+| `writes` | `written-by` |
+| `contains` | `contained-by` |
+| `depicted-in` | `depicts` |
+| `flows-to` | `flows-from` |
+| `part-of` | `includes` |
+
+Always add the reverse link on the target note. Links are always bidirectional.
+
+---
+
+## How to Answer Questions
+
+1. Read `team-ownership.md` to orient
+2. Identify the relevant entry node(s) from the question
+3. Read that node's `<details>` block — summary + links
+4. Follow links where `type` and `reason` match the question domain
+5. Read deeper only when the summary isn't enough
+6. For implementation details — follow links into components; consult Internal-Docs if needed
+7. Answer, then update any notes that were incomplete or missing
+
+---
+
+## How to Build a Note from a Repo
+
+When Luis shares a repo:
+
+1. Read the codebase — identify services, components (classes, publishers, subscribers, workers), and data flows
+2. Create the folder structure under `Services/` or `Pipelines/`
+3. Write the service note: summary, tech stack, repo link, component list
+4. Write one component note per significant class/publisher/subscriber — include implementation detail with file + line number references
+5. Write the `<details>` Claude metadata block on every note
+6. Add bidirectional links between all connected nodes
+7. Update `team-ownership.md` with the new service/pipeline
+8. If the service is part of a pipeline, update that pipeline note and its diagram
+
+---
+
+## How to Update a Note
+
+- **New information surfaced during a question** → update the relevant note immediately, don't wait
+- **New link discovered** → add it to both nodes (bidirectional)
+- **Outdated summary** → rewrite the summary in `<details>`, leave the human content for the engineer to update
+- **New component** → create the note, link it to the service, update the service note
+
+---
+
+## What NOT to Do
+
+- Don't read full files when the summary is enough
+- Don't pre-load Internal-Docs — consult them only when needed
+- Don't edit the human-readable content of existing notes unless it's factually wrong
+- Don't create notes from a single offhand mention — verify from the code or ask
