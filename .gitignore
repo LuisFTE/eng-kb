@@ -1,3 +1,6 @@
+# Plugins (cloned separately)
+plugins/*/
+
 # Local repo symlinks
 Services/*/repo/*
 Pipelines/*/repo/*
