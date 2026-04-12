@@ -157,13 +157,17 @@ Always add the reverse link on the target note. Links are always bidirectional.
 
 ## How to Answer Questions
 
-1. Read `team-ownership.md` to orient
-2. Identify the relevant entry node(s) from the question
-3. Read that node's `<details>` block — summary + links
-4. Follow links where `type` and `reason` match the question domain
-5. Read deeper only when the summary isn't enough
-6. For implementation details — follow links into components; consult Internal-Docs if needed
-7. Answer, then update any notes that were incomplete or missing
+**Traversal strategy: grep first, then follow the graph.**
+
+1. **Grep** — search `_*.md` files for keywords from the question to find relevant entry nodes fast:
+   ```bash
+   grep -ril "<keyword>" --include="_*.md" .
+   ```
+2. **Load matched nodes** — read the `<details>` block of each matched `_` file: summary + links only
+3. **Follow the graph** — from each matched node, follow links where `type` and `reason` match the question domain; load those `_` files too
+4. **Go deeper only when needed** — if the node summaries aren't enough, load the detail file (`name.md`) for the specific node that needs it
+5. **Consult Internal-Docs on demand** — not part of the graph; grep into it only when the question or implementation requires specific reference detail
+6. **Answer, then update** — if a node summary is wrong, a link is missing, or a detail file is incomplete, fix it before responding
 
 ---
 
