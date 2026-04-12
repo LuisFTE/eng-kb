@@ -1,16 +1,10 @@
 ---
 title: sample-internal-tool
-type: internal-doc
+type: internal-doc-detail
 tags: [internal, reference]
-repo: https://github.com/<org>/sample-internal-tool
 ---
 
-<details>
-<summary>Claude Metadata</summary>
-
-summary: "One sentence — what this internal tool does and when to use it."
-
-</details>
+← [_sample-internal-tool](_sample-internal-tool.md)
 
 ## Table of Contents
 

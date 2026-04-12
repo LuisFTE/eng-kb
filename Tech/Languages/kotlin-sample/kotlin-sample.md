@@ -1,21 +1,11 @@
 ---
 title: kotlin-sample
-type: language
+type: language-detail
 category: tech
 tags: [tech, language]
 ---
 
-<details>
-<summary>Claude Metadata</summary>
-
-summary: "One sentence — what this language is and where the team uses it."
-
-links:
-  - target: "[[Services/service-sample1/service-sample1]]"
-    type: used-by
-    reason: "service-sample1 is written in Kotlin"
-
-</details>
+← [_kotlin-sample](_kotlin-sample.md)
 
 ## Table of Contents
 

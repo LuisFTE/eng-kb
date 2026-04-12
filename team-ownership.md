@@ -1,20 +1,10 @@
 ---
 title: Team Ownership
-type: index
+type: index-detail
 tags: [index, ownership]
 ---
 
-<details>
-<summary>Claude Metadata</summary>
-
-summary: "Top-level entry point — all pipelines, services, and systems owned by this team."
-
-links:
-  - target: "[[Pipelines/sample-metrics-pipeline/sample-metrics-pipeline]]"
-    type: includes
-    reason: "Team owns this pipeline end to end"
-
-</details>
+← [_team-ownership](_team-ownership.md)
 
 ## Table of Contents
 

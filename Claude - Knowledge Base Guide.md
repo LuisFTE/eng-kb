@@ -39,14 +39,15 @@ You are both navigator and maintainer. If you find a gap while answering a quest
 
 ## First Thing Every Session
 
-Read `team-ownership.md` before doing anything else. It lists every pipeline and service the team owns and is your entry point into the graph.
+Read `_team-ownership.md` before doing anything else. It lists every pipeline and service the team owns and is your entry point into the graph.
 
 ---
 
 ## File Structure
 
-Every note follows this structure:
+Every note is split into two files:
 
+**`_name.md` — node file (lean, Claude navigates this)**
 ```markdown
 ---
 yaml frontmatter
@@ -58,22 +59,37 @@ yaml frontmatter
 summary: "One sentence — what this is and its current state."
 
 links:
-  - target: "[[...]]"
+  - target: "[[path/to/_other-node]]"
     type: link-type
     reason: "Why this link exists."
 
 </details>
 
 ## Links
-- [human readable](../path) — one line description
+- [_other-node](path/to/_other-node.md) — description
+- [Detail](name.md) — full documentation
+```
 
+**`name.md` — detail file (full content, human reads this)**
+```markdown
 ---
+yaml frontmatter
+---
+
+← [_name](_name.md)
+
+## Table of Contents
+...
 
 ## Overview
 ...content, diagrams, etc.
 ```
 
-**Read the `<details>` block first.** The summary and links are enough to understand the node and decide whether to go deeper. Only read the full file when the question requires it.
+**Rules:**
+- `_` files link only to other `_` files — the graph is between nodes
+- Detail files link back to their own `_` node only (bidirectional)
+- Claude reads `_` files to navigate; loads the detail file only when full content is needed
+- Always start navigation from `_team-ownership.md`
 
 ---
 

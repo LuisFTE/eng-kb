@@ -25,10 +25,10 @@ plugins/                   ← addons (e.g. eng-todo) — gitignored, local only
 ## How to use it
 
 ### With Claude
-Point Claude at this repo. It reads `team-ownership.md` first to orient, then navigates the graph by following links. Ask it anything — debugging, onboarding, impact analysis, feature design. It will trace the relevant subgraph and answer. If it finds a gap, it fills it in.
+Point Claude at this repo. It reads `_team-ownership.md` first to orient, then navigates the graph through `_` node files. Ask it anything — debugging, onboarding, impact analysis, feature design. It traces the relevant subgraph and answers. If it finds a gap, it fills it in.
 
 ### As documentation
-Browse the markdown files directly. Each file has a collapsible metadata block at the top (for Claude) followed by a table of contents, human-readable links, and content. Collapse the metadata and read normally.
+Every note is split into two files: a lean `_name.md` node (for Claude) and a full `name.md` detail file (for humans). Browse the non-`_` files directly — they contain the overview, diagrams, and implementation detail, with a back-link to the node at the top.
 
 ---
 

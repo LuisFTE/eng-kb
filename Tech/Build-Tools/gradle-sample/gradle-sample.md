@@ -1,21 +1,11 @@
 ---
 title: gradle-sample
-type: build-tool
+type: build-tool-detail
 category: tech
 tags: [tech, build-tool]
 ---
 
-<details>
-<summary>Claude Metadata</summary>
-
-summary: "One sentence — what this build tool is and where the team uses it."
-
-links:
-  - target: "[[Services/service-sample1/service-sample1]]"
-    type: used-by
-    reason: "service-sample1 uses Gradle as its build system"
-
-</details>
+← [_gradle-sample](_gradle-sample.md)
 
 ## Table of Contents
 

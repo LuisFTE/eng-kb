@@ -1,38 +1,16 @@
 ---
 title: component2
-type: component
-parent: service-sample1
+type: component-detail
 tags: [component]
 ---
 
-<details>
-<summary>Claude Metadata</summary>
-
-summary: "One sentence — what this component does."
-
-links:
-  - target: "[[Services/service-sample1/service-sample1]]"
-    type: contained-by
-    reason: "Belongs to service-sample1"
-  - target: "[[Services/service-sample1/components/component1]]"
-    type: flows-from
-    reason: "Receives processed data from component1"
-
-</details>
+← [_component2](_component2.md)
 
 ## Table of Contents
 
-- [Links](#links)
 - [Overview](#overview)
 - [Implementation](#implementation)
 - [Data Flow](#data-flow)
-
----
-
-## Links
-
-- [service-sample1](../service-sample1.md) — parent service
-- [component1](component1.md) — upstream component
 
 ---
 
