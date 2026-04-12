@@ -87,7 +87,8 @@ yaml frontmatter
 
 **Rules:**
 - `_` files link only to other `_` files — the graph is between nodes
-- Detail files link back to their own `_` node only (bidirectional)
+- `_` files link to their detail file (unidirectional: `_name.md` → `name.md`)
+- Detail files have no links — they are leaves
 - Claude reads `_` files to navigate; loads the detail file only when full content is needed
 - Always start navigation from `_team-ownership.md`
 

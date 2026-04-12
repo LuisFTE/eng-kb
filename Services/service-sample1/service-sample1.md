@@ -4,8 +4,6 @@ type: service-detail
 tags: [service]
 ---
 
-← [_service-sample1](_service-sample1.md)
-
 ## Table of Contents
 
 - [Overview](#overview)

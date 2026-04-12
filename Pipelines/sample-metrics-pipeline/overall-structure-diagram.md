@@ -4,8 +4,6 @@ type: diagram-detail
 tags: [diagram, pipeline]
 ---
 
-← [_overall-structure-diagram](_overall-structure-diagram.md)
-
 ## Table of Contents
 
 - [Architecture Diagram](#architecture-diagram)

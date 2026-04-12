@@ -4,8 +4,6 @@ type: index-detail
 tags: [index, ownership]
 ---
 
-← [_team-ownership](_team-ownership.md)
-
 ## Table of Contents
 
 - [Pipelines](#pipelines)

@@ -4,8 +4,6 @@ type: pipeline-detail
 tags: [pipeline]
 ---
 
-← [_sample-metrics-pipeline](_sample-metrics-pipeline.md)
-
 ## Table of Contents
 
 - [Overview](#overview)

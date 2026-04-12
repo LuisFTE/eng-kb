@@ -4,8 +4,6 @@ type: component-detail
 tags: [component]
 ---
 
-← [_component2](_component2.md)
-
 ## Table of Contents
 
 - [Overview](#overview)

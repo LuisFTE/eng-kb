@@ -5,8 +5,6 @@ category: tech
 tags: [tech, build-tool]
 ---
 
-← [_gradle-sample](_gradle-sample.md)
-
 ## Table of Contents
 
 - [Overview](#overview)

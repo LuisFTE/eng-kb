@@ -5,8 +5,6 @@ category: tech
 tags: [tech, language]
 ---
 
-← [_kotlin-sample](_kotlin-sample.md)
-
 ## Table of Contents
 
 - [Overview](#overview)

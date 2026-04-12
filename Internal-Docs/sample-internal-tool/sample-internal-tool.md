@@ -4,8 +4,6 @@ type: internal-doc-detail
 tags: [internal, reference]
 ---
 
-← [_sample-internal-tool](_sample-internal-tool.md)
-
 ## Table of Contents
 
 - [Overview](#overview)
