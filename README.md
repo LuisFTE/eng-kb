@@ -4,6 +4,8 @@ A team engineering knowledge base — interlinked markdown files that map every 
 
 Dual-purpose: Claude uses it as a context window for development assistance; engineers use it as documentation.
 
+**Design writeup:** [Knowledge-Graph Context Layer for Coding Agents](docs/context-layer-writeup.md): the architecture (progressive disclosure over a knowledge graph, ~10x fewer tokens per question), staleness checks, self-healing, and open design questions. Visualizer: [eng-viz](https://github.com/LuisFTE/eng-viz).
+
 ---
 
 ## What's in here
